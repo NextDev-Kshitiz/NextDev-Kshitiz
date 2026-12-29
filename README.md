@@ -1,68 +1,48 @@
-# Kshitiz Jain
+# 🕷️ Kshitiz Jain
+
+### Developer • Builder • Founder of NextDev
 
 > Building the future through code, AI & engineering.
 
-## Header
-
-Hi, I'm **Kshitiz Jain**. This README shares what I'm building, the tools I use, and the work I'm proud of.
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain hero section" />
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+ideas+into+reality.;Exploring+Software+%26+AI.;Learning.+Building.+Improving." alt="Typing SVG" />
 </p>
 
-## About Me
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Kshitiz Jain**, the developer behind **NextDev**.
+
+I'm passionate about technology, software development, AI, and engineering. I enjoy experimenting with ideas, learning new technologies, and building projects that solve real problems.
+
+- 🚀 Building **NextDev**
+- 💻 Exploring web development and software engineering
+- 🤖 Interested in AI and intelligent applications
+- 🛠️ Learning by building real-world projects
+- 🎯 Focused on continuous improvement
+
+**My philosophy:** Learn. Build. Experiment. Repeat.
+
+## ⚡ Tech Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/about?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain about section" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,linux&theme=dark" alt="Technology stack" />
 </p>
 
-## Skills
+## 🚀 Featured Work
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain stack section" />
-  </picture>
-</p>
+### NextDev
 
-## GitHub Stats
+Building digital experiences and exploring ideas through software and technology.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain stats section" />
-  </picture>
-</p>
+🌐 Website: https://nextdevelopers.in
 
-## Projects
+### Other Experiments
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain projects section" />
-  </picture>
-</p>
+I also enjoy experimenting with personal software projects, developer tools, and creative applications.
 
-## Heatmap
+Explore my repositories to see what I'm working on.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/heatmap?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain heatmap section" />
-  </picture>
-</p>
+## 📊 GitHub Statistics
 
-## Connect
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e&mode=light" />
-    <img src="https://www.gitskins.com/api/section/social?username=NextDev-Kshitiz&theme=neon&style=terminal&nw=ISgQ6lDVTIIGxo5e" alt="Kshitiz Jain social section" />
-  </picture>
-</p>
